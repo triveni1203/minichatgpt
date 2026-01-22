@@ -1,0 +1,2 @@
+# minichatgpt
+my info
